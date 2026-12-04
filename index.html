@@ -387,6 +387,19 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         <div class="det-tags"><span>ci/cd</span><span>ruby / onigmo</span><span>cve triage</span><span>poisoned-poc hunting</span></div>
         <p style="margin-top:16px"><a class="btn sm magnetic" href="https://github.com/idsin02/Queries-and-Detection-rules" rel="noopener">view repository →</a></p>
       </div>
+      <div class="card det-package reveal" data-tags="kql cql sigma yara">
+        <h3>ARTEX &amp; BLUEBEAM — Agentic Intrusion Tradecraft <span class="cve-tag crit">AGENTIC INTRUSION</span></h3>
+        <p style="margin-top:12px">Detection &amp; triage package for intrusions reported to use the ARTEX AI pentest framework and for BLUEBEAM webshell operations. Content covers web/DB-parent execution, MySQL general-log JSP poisoning, the BLUEBEAM hex-boundary command wrapper, Potato-family and CVE-2026-31431 privilege escalation, webhook/ntfy exfiltration, scripted Kudu API abuse, cloud control-plane probing, and AD post-exploitation — with tiered IOCs that keep shared-VPN and low-confidence infrastructure hunt-only.</p>
+        <div class="det-stats">
+          <div><b>11</b><small>KQL · Sentinel</small></div>
+          <div><b>11</b><small>CQL · Chronicle</small></div>
+          <div><b>10</b><small>Sigma rules</small></div>
+          <div><b>3</b><small>YARA files</small></div>
+          <div><b>1</b><small>IOC list</small></div>
+        </div>
+        <div class="det-tags"><span>windows + linux</span><span>webshell</span><span>cloud control plane</span><span>exfiltration</span><span>tiered iocs</span></div>
+        <p style="margin-top:16px"><a class="btn sm magnetic" href="https://github.com/idsin02/Queries-and-Detection-rules" rel="noopener">view repository →</a> <a class="btn sm" href="#playground">open ARTEX lab ↓</a></p>
+      </div>
     </div>
     <p class="section-lede reveal" style="margin-top:24px;font-size:14px">Every query is mapped to a detection layer and documented with its telemetry source, logic, and triage notes in the package README.</p>
   </div>
@@ -401,7 +414,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
     <div class="lab-selector reveal" role="group" aria-label="Select detection lab">
       <button type="button" class="lab-option active" data-lab="php2shell"><b>PHP2Shell lab</b><small>Preserved 42-rule detection library and public-safe simulation.</small></button>
       <button type="button" class="lab-option" data-lab="active-directory"><b>Active Directory lab</b><small>24 sanitized identity and directory threat-hunting use cases.</small></button>
-      <button type="button" class="lab-option" data-lab="artex" disabled aria-disabled="true"><b>Artex lab</b><span class="under">Under Construction</span><small>Listed for future publication; no placeholder functionality.</small></button>
+      <button type="button" class="lab-option" data-lab="artex"><b>ARTEX lab</b><small>36 ARTEX / BLUEBEAM detections: KQL, CQL, Sigma, YARA, correlated investigations and IOC enrichment.</small></button>
     </div>
     <div class="lab-shell reveal" id="detectionLab">
       <div class="lab-toolbar">
@@ -424,7 +437,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         </div>
       </div>
     </div>
-    <p class="pg-foot reveal">// deterministic synthetic telemetry · reserved documentation addresses · no client data · simulated TI only · PHP2Shell public copy excludes private-feed indicators and working exploit links</p>
+    <p class="pg-foot reveal">// deterministic synthetic telemetry · reserved documentation addresses · no client data · simulated TI only · PHP2Shell public copy excludes private-feed indicators and working exploit links · ARTEX lab places reported indicators inside synthetic events only</p>
   </div>
 </section>
 <div class="lab-toast" id="labToast" role="status" aria-live="polite"></div>
@@ -622,7 +635,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
       </div>
       <div class="resume-dl">
         <a class="btn primary magnetic" href="Dhruv_Singh_Resume.docx" download>
-          <svg viewBox="0 0 6 6" fill="currentColor" aria-hidden="true"><path d="M8 1a.5.5 0 0 1 .5.5v7.8l2.6-2.65a.5.5 0 0 1 .7.7l-3.5 3.56a.5.5 0 0 1-.7 0L3.7 7.35a.5.5 0 0 1 .7-.7l2.6 2.64V1.5A.5.5 0 0 1 8 1zM2 11.5a.5.5 0 0 1 .5.5v1a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-1a.5.5 0 0 1 1 0v1a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1a.5.5 0 0 1 .5-.5z"/></svg>
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a.5.5 0 0 1 .5.5v7.8l2.6-2.65a.5.5 0 0 1 .7.7l-3.5 3.56a.5.5 0 0 1-.7 0L3.7 7.35a.5.5 0 0 1 .7-.7l2.6 2.64V1.5A.5.5 0 0 1 8 1zM2 11.5a.5.5 0 0 1 .5.5v1a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-1a.5.5 0 0 1 1 0v1a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1a.5.5 0 0 1 .5-.5z"/></svg>
           Download résumé (DOCX)
         </a>
         <a class="btn magnetic" href="https://www.linkedin.com/in/dhruv-singh-810ba6201" rel="noopener">LinkedIn profile →</a>
@@ -823,6 +836,7 @@ document.addEventListener('keydown',function(e){
 <script src="assets/js/investigations.js"></script>
 <script src="assets/js/engine.js"></script>
 <script src="assets/js/phase2-engine.js"></script>
+<script src="assets/js/artex-library.js"></script>
 <script src="assets/js/playground.js"></script>
 </body>
 </html>
