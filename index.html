@@ -9,10 +9,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="DHRUxMAN — Threat Hunter · Detection Engineering · DFIR">
 <meta property="og:description" content="I turn adversary behavior into defensible signal. Research → Detection → Validation.">
-<meta property="og:image" content="{{OG_IMAGE_URL}}">
-<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="https://idsin02.github.io/assets/img/og-card.png">
+<meta property="og:url" content="https://idsin02.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{{FAVICON_URL}}">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://idsin02.github.io/">
+<link rel="alternate" type="application/rss+xml" title="DHRUxMAN on Medium" href="https://medium.com/feed/@DhruxMan">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dhruv Singh", "alternateName": "DHRUxMAN", "url": "https://idsin02.github.io/", "jobTitle": "Threat Hunter", "worksFor": {"@type": "Organization", "name": "Tata Consultancy Services"}, "address": {"@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN"}, "sameAs": ["https://github.com/idsin02", "https://medium.com/@DhruxMan", "https://www.linkedin.com/in/dhruv-singh-810ba6201"]}</script>
 <style>
 :root{
   --bg:#07090c; --bg2:#0d1117; --panel:#111821; --line:#1f2a36;
@@ -177,6 +180,18 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 .cert figcaption{margin-top:12px;font-size:14px;line-height:1.45}
 .cert .tag{margin-bottom:4px}
 @media (max-width:980px){.eng-stats{grid-template-columns:repeat(2,1fr)}}
+html:root{--dim:#8494a5}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.now{font-family:var(--mono);font-size:12px;color:var(--muted);margin:-14px 0 28px;max-width:600px}.now b{color:var(--accent2)}
+.timeline{list-style:none;border-left:2px solid var(--line);margin-left:6px;display:grid;gap:26px}
+.timeline li{position:relative;padding-left:24px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline time{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.timeline p{color:var(--muted);font-size:14px;max-width:720px}
+.more{margin-top:24px}.more summary{cursor:pointer;font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:18px}
+.contact-main{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.contact-links{display:flex;flex-wrap:wrap;gap:18px;font-family:var(--mono);font-size:13px}
+.repo-stat{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
 /* RESPONSIVE */
 @media (max-width:980px){
   .hero,.about,.resume{grid-template-columns:1fr}
@@ -204,6 +219,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">MENU</button>
     <ul id="nav-links">
       <li><a href="#about">about</a></li>
+      <li><a href="#career">career</a></li>
       <li><a href="#research">research</a></li>
       <li><a href="#engagement">engagement</a></li>
       <li><a href="#detection">detections</a></li>
@@ -224,6 +240,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
     <div class="status"><span class="dot" aria-hidden="true"></span>STATUS: Active · Open to research collaboration | Track: GCIH (SEC504)</div>
     <h1>I turn adversary behavior into <em>defensible signal.</em></h1>
     <p class="lead"><strong>Dhruv Singh / DHRUxMAN</strong> — Threat Hunter and security researcher focused on detection engineering, adversary emulation, vulnerability analysis, and practical security tooling.</p>
+    <p class="now"><b>currently:</b> researching agentic intrusions and virtualization-layer detection · studying SEC504 (GCIH track)</p>
     <div class="cta">
       <a class="btn primary" href="https://idsin02.github.io/labs">Launch detection lab ↗</a>
       <a class="btn" href="https://github.com/idsin02" target="_blank" rel="noopener noreferrer">Inspect GitHub →</a>
@@ -266,10 +283,18 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
     </div>
   </div>
 </section>
+<!-- CAREER -->
+<section id="career">
+  <div class="wrap">
+    <p class="eyebrow">02 — career timeline</p>
+    <h2>The path so far.</h2>
+    <ol class="timeline"><li><time>Jul 2025 — present</time><h3>Security Operations Analyst, MDR Threat Hunting · Tata Consultancy Services</h3><p>Hypothesis-driven hunts across endpoint, identity, email, cloud and network telemetry. Threat-hunting SME, training analysts on methodology and KQL.</p></li><li><time>Jul 2024 — present</time><h3>Independent research · DHRUxMAN</h3><p>Publishing vulnerability and threat research on Medium, with public detection content on GitHub.</p></li><li><time>2025</time><h3>B.E. Computer Engineering (Cyber Security)</h3><p>Thakur College of Engineering and Technology, Mumbai. CGPA 9.00.</p></li><li><time>Sep — Nov 2023</time><h3>Digital Forensic Intern · Cyber Secure India</h3><p>Supported cybersecurity and digital forensics work through digital evidence handling.</p></li><li><time>Jul — Aug 2023</time><h3>Cyber Security Intern (VAPT) · Qseap Infotech</h3><p>Web application testing, including SQL injection and XSS findings with remediation guidance.</p></li></ol>
+  </div>
+</section>
 <!-- 02 FOCUS -->
 <section id="focus">
   <div class="wrap">
-    <p class="eyebrow">02 — core focus</p>
+    <p class="eyebrow">03 — core focus</p>
     <h2>Where I spend my time.</h2>
     <p class="sub">Six operational areas. Each one connects to published work, a maintained repository, or professional practice.</p>
     <div class="grid g3">
@@ -288,7 +313,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ RESEARCH ============ -->
 <section id="research">
   <div class="wrap">
-    <p class="eyebrow reveal">03 — featured research</p>
+    <p class="eyebrow reveal">04 — featured research</p>
     <h2 class="reveal">Published threat research.</h2>
     <p class="section-lede reveal">In-depth analyses published on Medium under DHRUxMAN. Verified activity is separated from reported claims — no inflated findings.</p>
 
@@ -344,6 +369,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         </div>
         <a class="read" href="https://medium.com/@DhruxMan/hola-hackers-im-dhruv-singh-a-cybersecurity-enthusiast-passionate-about-exploring-the-depths-834a9d140115" rel="noopener">read on medium →</a>
       </article>
+      <div class="sr-only" id="articleCount" role="status" aria-live="polite"></div>
       <div class="no-results" id="noResults">no articles match your search.</div>
     </div>
     <p class="section-lede reveal" style="margin-top:24px;font-size:14px">Full archive with reading time and responses on <a href="https://medium.com/@DhruxMan" rel="noopener">medium.com/@DhruxMan</a>.</p>
@@ -353,7 +379,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ MEDIUM ENGAGEMENT ============ -->
 <section id="engagement">
   <div class="wrap">
-    <p class="eyebrow reveal">04 — reader engagement</p>
+    <p class="eyebrow reveal">05 — reader engagement</p>
     <h2 class="reveal">Read, and responded to.</h2>
     <p class="sub">Figures and comments captured from my Medium account, December 2026. Totals cover the five articles listed above.</p>
     <div class="eng-stats">
@@ -385,7 +411,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ DETECTION ============ -->
 <section id="detection">
   <div class="wrap">
-    <p class="eyebrow reveal">05 — detection engineering</p>
+    <p class="eyebrow reveal">06 — detection engineering</p>
     <h2 class="reveal">Detection content I maintain.</h2>
     <p class="section-lede reveal">My <a href="https://github.com/idsin02/Queries-and-Detection-rules" rel="noopener">Queries-and-Detection-rules</a> repository is a library of detection &amp; triage packages for actively exploited vulnerabilities. Each package follows the same defensive pipeline and ships content in multiple formats so it works across the tools teams actually run.</p>
 
@@ -468,7 +494,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ INTERACTIVE DETECTION LAB ============ -->
 <section id="playground">
   <div class="wrap">
-    <p class="eyebrow reveal">06 — detection engineering lab</p>
+    <p class="eyebrow reveal">07 — detection engineering lab</p>
     <h2 class="reveal">Run a hunt. Investigate, correlate, tune.</h2>
     <p class="section-lede reveal">Choose a lab, load a KQL, CQL, Sigma, or YARA rule, execute deterministic synthetic telemetry, and move through ATT&amp;CK mapping, process investigation, attack timeline, IOC enrichment, and detection tuning.</p>
     <div class="lab-selector reveal" role="group" aria-label="Select detection lab">
@@ -483,7 +509,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         <span class="lab-honesty" id="labSelfTest">self-test: loading</span>
       </div>
       <div class="lab-grid">
-        <aside class="lab-library" aria-label="Detection library"><div class="lab-library-head"><strong>detection library</strong><small>schema-driven · selected lab only</small></div><div id="labLibrary"></div></aside>
+        <aside class="lab-library" aria-label="Detection library"><div class="lab-library-head"><strong>detection library</strong><small>schema-driven · selected lab only</small></div><div id="labLibrary"></div><div class="sr-only" id="labLibCount" role="status" aria-live="polite"></div></aside>
         <div class="lab-main">
           <header class="lab-detection-head"><div class="lab-title-row"><div><h3 id="labTitle">Detection</h3><p id="labDesc"></p></div><div class="lab-badges" id="labBadges"></div></div><div class="lab-meta" id="labMeta"></div></header>
           <nav class="lab-tabs" aria-label="Detection workspace tabs">
@@ -505,7 +531,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ ATT&CK ============ -->
 <section id="attack">
   <div class="wrap">
-    <p class="eyebrow reveal">07 — att&amp;ck coverage</p>
+    <p class="eyebrow reveal">08 — att&amp;ck coverage</p>
     <h2 class="reveal">Techniques I actively hunt.</h2>
     <p class="section-lede reveal">A focused slice of MITRE ATT&amp;CK across four tactics. Select a technique to see how I hunt it and which forensic artifacts I scrutinize.</p>
     <div class="legend reveal">
@@ -520,7 +546,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ PROJECTS ============ -->
 <section id="projects">
   <div class="wrap">
-    <p class="eyebrow reveal">08 — featured projects</p>
+    <p class="eyebrow reveal">09 — featured projects</p>
     <h2 class="reveal">Built, maintained, and documented.</h2>
     <p class="section-lede reveal">Quality over quantity — these are the projects that best represent how I work.</p>
     <div class="article-list reveal" style="margin-top:36px">
@@ -558,7 +584,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ TEMP.HEX ============ -->
 <section id="temphex">
   <div class="wrap">
-    <p class="eyebrow reveal">09 — temp.hex</p>
+    <p class="eyebrow reveal">10 — temp.hex</p>
     <h2 class="reveal">temp.hex — adversary emulation, end to end.</h2>
     <p class="section-lede reveal"><b>temp.hex</b> is my threat hunting lab: a controlled, staged emulation of the tradecraft associated with TEMP.Hex — a China-nexus espionage actor also tracked as <b>Sogu</b>, known for USB-borne entry into air-gapped and isolated networks. Rather than reading about the actor, I rebuilt its attack chain in a lab, captured the telemetry, and wrote the hunts.</p>
     <div class="tex-flow reveal">
@@ -590,7 +616,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ SKILLS (BENTO) ============ -->
 <section id="skills">
   <div class="wrap">
-    <p class="eyebrow reveal">10 — operational capabilities</p>
+    <p class="eyebrow reveal">11 — operational capabilities</p>
     <h2 class="reveal">Proof of work, not percentages.</h2>
     <p class="section-lede reveal">Capabilities organized into operational pillars — each tied to work you can see on this page. Dashed tags mark tooling I'm actively building depth in.</p>
     <div class="bento reveal">
@@ -649,7 +675,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ LEARNING ============ -->
 <section id="learning">
   <div class="wrap">
-    <p class="eyebrow reveal">11 — learning &amp; development</p>
+    <p class="eyebrow reveal">12 — learning &amp; development</p>
     <h2 class="reveal">Always studying the adversary.</h2>
     <div style="margin-top:32px">
       <div class="learning-item reveal">
@@ -680,10 +706,10 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ CERTIFICATES ============ -->
 <section id="certificates">
   <div class="wrap">
-    <p class="eyebrow reveal">12 — certifications &amp; awards</p>
+    <p class="eyebrow reveal">13 — certifications &amp; awards</p>
     <h2 class="reveal">Credentials.</h2>
     <p class="sub">Select a certificate to view it full size.</p>
-    <div class="grid g3">
+    <div class="grid g2">
       <figure class="card cert">
         <a class="cert-frame" href="assets/img/certs/sc-200.jpg" target="_blank" rel="noopener">
           <span>screenshot coming soon</span>
@@ -691,6 +717,16 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         </a>
         <figcaption><span class="tag">certification</span>Microsoft Certified: Security Operations Analyst Associate (SC-200)</figcaption>
       </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/ctiga.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/ctiga.jpg" alt="Certified Threat Intelligence &amp; Governance Analyst (CTIGA)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</figcaption>
+      </figure>
+    </div>
+    <details class="more"><summary>additional credentials and awards (5)</summary>
+    <div class="grid g3">
       <figure class="card cert">
         <a class="cert-frame" href="assets/img/certs/claude-architect-professional.jpg" target="_blank" rel="noopener">
           <span>screenshot coming soon</span>
@@ -704,13 +740,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
           <img src="assets/img/certs/cllmsp.jpg" alt="Certified LLM Security Professional (CLLMSP)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
         </a>
         <figcaption><span class="tag">certification</span>Certified LLM Security Professional (CLLMSP)</figcaption>
-      </figure>
-      <figure class="card cert">
-        <a class="cert-frame" href="assets/img/certs/ctiga.jpg" target="_blank" rel="noopener">
-          <span>screenshot coming soon</span>
-          <img src="assets/img/certs/ctiga.jpg" alt="Certified Threat Intelligence &amp; Governance Analyst (CTIGA)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
-        </a>
-        <figcaption><span class="tag">certification</span>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</figcaption>
       </figure>
       <figure class="card cert">
         <a class="cert-frame" href="assets/img/certs/c3sa.jpg" target="_blank" rel="noopener">
@@ -734,13 +763,14 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         <figcaption><span class="tag">award</span>On the Spot (Team) Award</figcaption>
       </figure>
     </div>
+    </details>
   </div>
 </section>
 
 <!-- ============ RESUME ============ -->
 <section id="resume">
   <div class="wrap">
-    <p class="eyebrow reveal">13 — resume</p>
+    <p class="eyebrow reveal">14 — resume</p>
     <h2 class="reveal">The formal version.</h2>
     <div class="card resume-box reveal">
       <div>
@@ -754,10 +784,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
         </ul>
       </div>
       <div class="resume-dl">
-        <a class="btn primary magnetic" href="Dhruv_Singh_Resume.docx" download>
+        <a class="btn primary magnetic" href="Dhruv_Singh_Resume.pdf" download>
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a.5.5 0 0 1 .5.5v7.8l2.6-2.65a.5.5 0 0 1 .7.7l-3.5 3.56a.5.5 0 0 1-.7 0L3.7 7.35a.5.5 0 0 1 .7-.7l2.6 2.64V1.5A.5.5 0 0 1 8 1zM2 11.5a.5.5 0 0 1 .5.5v1a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-1a.5.5 0 0 1 1 0v1a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1a.5.5 0 0 1 .5-.5z"/></svg>
-          Download résumé (DOCX)
+          Download résumé (PDF)
         </a>
+        <a class="btn" href="Dhruv_Singh_Resume.docx" download>DOCX version</a>
         <a class="btn magnetic" href="https://www.linkedin.com/in/dhruv-singh-810ba6201" rel="noopener">LinkedIn profile →</a>
       </div>
     </div>
@@ -767,26 +798,14 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ CONTACT ============ -->
 <section id="contact">
   <div class="wrap">
-    <p class="eyebrow reveal">14 — contact</p>
+    <p class="eyebrow reveal">15 — contact</p>
     <h2 class="reveal">Let's talk security.</h2>
     <p class="section-lede reveal">Open to conversations about threat research, detection engineering, hunting, and security tooling.</p>
-    <div class="contact-grid reveal">
-      <a class="card contact-card" href="mailto:dhruvsingh2371@gmail.com">
-        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 3A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3h-13zM1.6 4.4 8 8.9l6.4-4.5H1.6zM15 5.5v7a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-7l6.7 4.7a.5.5 0 0 0 .6 0L15 5.5z"/></svg>
-        <div><span class="lbl">email</span><div class="val">dhruvsingh2371@gmail.com</div></div>
-      </a>
-      <a class="card contact-card" href="https://github.com/idsin02" rel="noopener">
-        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        <div><span class="lbl">github</span><div class="val">github.com/idsin02</div></div>
-      </a>
-      <a class="card contact-card" href="https://medium.com/@DhruxMan" rel="noopener">
-        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.5 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm6.4.3c1.05 0 1.9 1.66 1.9 3.7s-.85 3.7-1.9 3.7S9 10.04 9 8s.85-3.7 1.9-3.7zm3.15.5c.37 0 .67 1.43.67 3.2s-.3 3.2-.67 3.2-.67-1.43-.67-3.2.3-3.2.67-3.2z"/></svg>
-        <div><span class="lbl">medium</span><div class="val">medium.com/@DhruxMan</div></div>
-      </a>
-      <a class="card contact-card" href="https://www.linkedin.com/in/dhruv-singh-810ba6201" rel="noopener">
-        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.63 1H2.37A1.37 1.37 0 0 0 1 2.37v11.26A1.37 1.37 0 0 0 2.37 15h11.26A1.37 1.37 0 0 0 15 13.63V2.37A1.37 1.37 0 0 0 13.63 1zM5.2 12.6H3.4V6.4h1.8v6.2zM4.3 5.6a1.05 1.05 0 1 1 0-2.1 1.05 1.05 0 0 1 0 2.1zm8.3 7h-1.8V9.4c0-.83-.3-1.4-1.05-1.4-.57 0-.9.38-1.05.75-.06.13-.07.32-.07.5v3.35H6.85V6.4h1.8v.8c.24-.37.67-.9 1.63-.9 1.19 0 2.32.78 2.32 2.45v3.85z"/></svg>
-        <div><span class="lbl">linkedin</span><div class="val">in/dhruv-singh-810ba6201</div></div>
-      </a>
+    <div class="card contact-main reveal">
+      <button class="btn primary" type="button" id="mailBtn" data-u="dhruvsingh2371" data-d="gmail.com">Email me about threat hunting</button>
+      <p id="mailOut" aria-live="polite"></p>
+      <noscript><p>JavaScript is off. Reach me on LinkedIn.</p></noscript>
+      <div class="contact-links"><a href="https://www.linkedin.com/in/dhruv-singh-810ba6201" rel="noopener">linkedin →</a><a href="https://github.com/idsin02" rel="noopener">github →</a><a href="https://medium.com/@DhruxMan" rel="noopener">medium →</a></div>
     </div>
   </div>
 </section>
@@ -864,10 +883,28 @@ search.addEventListener('input',function(){
   var q=search.value.trim().toLowerCase(),n=0;
   arts.forEach(function(a){var hit=!q||(a.dataset.title+' '+a.textContent).toLowerCase().indexOf(q)>-1;a.classList.toggle('hidden',!hit);if(hit)n++});
   noRes.style.display=n?'none':'block';
+  $('#articleCount').textContent=n+(n===1?' article':' articles')+' shown';
 });
 document.addEventListener('keydown',function(e){
   if(e.key==='/' && document.activeElement.tagName!=='INPUT' && document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();search.focus();search.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})}
 });
+
+/* ---- lab result count ---- */
+var lib=$('#labLibrary');
+if(lib && window.MutationObserver){new MutationObserver(function(){var n=$$('.lab-det',lib).length,m=n+' detections listed',o=$('#labLibCount');if(o.textContent!==m)o.textContent=m}).observe(lib,{childList:true,subtree:true})}
+
+/* ---- email reveal ---- */
+var mb=$('#mailBtn');
+mb.addEventListener('click',function(){var m=mb.dataset.u+'@'+mb.dataset.d,a=document.createElement('a');a.href='mailto:'+m+'?subject='+encodeURIComponent('Threat hunting');a.textContent=m;$('#mailOut').replaceChildren(a);a.focus()});
+
+/* ---- live repo stats (silent if GitHub is unreachable) ---- */
+if(window.fetch){$$('#projects .project').forEach(function(card){
+  var link=$('h3 a',card),repo=link.href.split('github.com/')[1];
+  fetch('https://api.github.com/repos/'+repo).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!d.pushed_at)return;var p=document.createElement('p');p.className='repo-stat';
+    p.textContent=(d.stargazers_count?'★ '+d.stargazers_count+' · ':'')+'last push '+new Date(d.pushed_at).toLocaleDateString('en-GB',{month:'short',year:'numeric'});
+    link.closest('div').appendChild(p)}).catch(function(){});
+})}
 
 /* ---- detection filter ---- */
 $$('.filter-row .chip').forEach(function(btn){
@@ -951,12 +988,12 @@ document.addEventListener('keydown',function(e){
 });
 })();
 </script>
-<script src="assets/js/library.js"></script>
-<script src="assets/js/ad-library.js"></script>
-<script src="assets/js/investigations.js"></script>
-<script src="assets/js/engine.js"></script>
-<script src="assets/js/phase2-engine.js"></script>
-<script src="assets/js/artex-library.js"></script>
-<script src="assets/js/playground.js"></script>
+<script defer src="assets/js/library.js"></script>
+<script defer src="assets/js/ad-library.js"></script>
+<script defer src="assets/js/investigations.js"></script>
+<script defer src="assets/js/engine.js"></script>
+<script defer src="assets/js/phase2-engine.js"></script>
+<script defer src="assets/js/artex-library.js"></script>
+<script defer src="assets/js/playground.js"></script>
 </body>
 </html>
