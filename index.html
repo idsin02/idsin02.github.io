@@ -160,6 +160,23 @@ h2{font-size:clamp(26px,3.5vw,38px);line-height:1.2;margin-bottom:14px}
 .contact .tag{margin-bottom:4px}
 .contact span.v{font-family:var(--mono);font-size:14px;word-break:break-all}
 footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);font-size:12px;color:var(--muted);text-align:center}
+/* ENGAGEMENT */
+.eng-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.eng-stats strong{display:block;font-family:var(--mono);font-size:30px;color:var(--accent)}
+.eng-stats span{font-size:13px;color:var(--muted)}
+.eng-h{font-size:17px;margin:32px 0 14px}
+.shots{align-items:start}
+.shot{display:block;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#1b1b1b}
+.shot:hover{border-color:var(--accent)}
+.shot img{display:block;width:100%;height:auto}
+/* CERTIFICATES */
+.cert{padding:14px}
+.cert-frame{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;border:1px dashed var(--line);border-radius:8px;background:var(--bg2);overflow:hidden;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.cert-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--bg2)}
+.cert-frame.has-img span{visibility:hidden}
+.cert figcaption{margin-top:12px;font-size:14px;line-height:1.45}
+.cert .tag{margin-bottom:4px}
+@media (max-width:980px){.eng-stats{grid-template-columns:repeat(2,1fr)}}
 /* RESPONSIVE */
 @media (max-width:980px){
   .hero,.about,.resume{grid-template-columns:1fr}
@@ -188,11 +205,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
     <ul id="nav-links">
       <li><a href="#about">about</a></li>
       <li><a href="#research">research</a></li>
+      <li><a href="#engagement">engagement</a></li>
       <li><a href="#detection">detections</a></li>
       <li><a href="#playground">playground</a></li>
       <li><a href="#attack">ATT&amp;CK</a></li>
       <li><a href="#projects">projects</a></li>
       <li><a href="#skills">capabilities</a></li>
+      <li><a href="#certificates">certificates</a></li>
       <li><a href="#contact">contact</a></li>
       <li><a class="oss" href="https://github.com/idsin02" target="_blank" rel="noopener noreferrer">OPEN_SOURCE</a></li>
     </ul>
@@ -269,7 +288,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ RESEARCH ============ -->
 <section id="research">
   <div class="wrap">
-    <p class="eyebrow reveal">02 — featured research</p>
+    <p class="eyebrow reveal">03 — featured research</p>
     <h2 class="reveal">Published threat research.</h2>
     <p class="section-lede reveal">In-depth analyses published on Medium under DHRUxMAN. Verified activity is separated from reported claims — no inflated findings.</p>
 
@@ -281,17 +300,15 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 
     <div class="article-list" id="articleList">
       <article class="article reveal" data-title="boundary crossing detection engineering vcenter esxi tier-0 tier 0 vmware virtualization hypervisor">
-        <!-- TODO: confirm publish month and summary -->
-        <span class="date">2026</span>
+        <span class="date">nov 2026</span>
         <div>
           <span class="cat">detection engineering</span>
-          <h3><a href="https://medium.com/@DhruxMan/boundary-crossing-detection-engineering-for-vcenter-esxi-and-the-tier-0-systems-they-hold-821ae500569b" rel="noopener">Boundary Crossing: Detection Engineering for vCenter, ESXi, and the Tier-0 Systems They Hold</a></h3>
+          <h3><a href="https://medium.com/@DhruxMan/boundary-crossing-detection-engineering-for-vcenter-esxi-and-the-tier-0-systems-they-hold-821ae500569b" rel="noopener">Boundary-Crossing Detection Engineering for vCenter, ESXi and the Tier-0 Systems They Hold</a></h3>
           <p>A detection engineering look at vCenter, ESXi and the Tier-0 systems they hold, focused on defending the virtualization layer.</p>
         </div>
         <a class="read" href="https://medium.com/@DhruxMan/boundary-crossing-detection-engineering-for-vcenter-esxi-and-the-tier-0-systems-they-hold-821ae500569b" rel="noopener">read on medium →</a>
       </article>
       <article class="article reveal" data-title="artex in the wild agentic intrusions ai attackers cloud identity detection engineering threat research">
-        <!-- TODO: confirm publish month -->
         <span class="date">nov 2026</span>
         <div>
           <span class="cat">threat research</span>
@@ -307,25 +324,25 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
           <h3><a href="https://medium.com/@DhruxMan/php2shell-cve-2026-109618-109619-hits-php-5-4-08d32eefd0e4" rel="noopener">PHP2Shell (CVE-2026-109618 / 109619) hits PHP 5.4+</a></h3>
           <p>An in-depth threat analysis of a PHP core (Zend Engine) memory-corruption flaw enabling unauthenticated RCE under default Apache mod_php configurations — affecting every PHP release from 5.4 to 8.5.11. Covers vulnerability mechanics, the exploitation timeline, and carefully separates confirmed in-the-wild activity from unconfirmed claims.</p>
         </div>
-        <a class="read" href="https://medium.com/@DhruxMan/hex-encoding-in-xss-a-sneaky-bypass-story-5c413aec49b5" rel="noopener">read on medium →</a>
+        <a class="read" href="https://medium.com/@DhruxMan/php2shell-cve-2026-109618-109619-hits-php-5-4-08d32eefd0e4" rel="noopener">read on medium →</a>
       </article>
       <article class="article reveal" data-title="hex encoding xss bypass filter vulnerability research web security">
         <span class="date">dec 2024</span>
         <div>
           <span class="cat">vulnerability research · web security</span>
-          <h3><a href="https://medium.com/@DhruxMan" rel="noopener">Hex Encoding in XSS: A Sneaky Bypass Story</a></h3>
+          <h3><a href="https://medium.com/@DhruxMan/hex-encoding-in-xss-a-sneaky-bypass-story-5c413aec49b5" rel="noopener">Hex Encoding in XSS: A Sneaky Bypass Story</a></h3>
           <p>How hex encoding defeats naive XSS filtering — a technical walkthrough of the bypass primitive, why filters miss it, and how to think about encoder-aware validation.</p>
         </div>
-        <a class="read" href="https://medium.com/@DhruxMan/hola-hackers-im-dhruv-singh-a-cybersecurity-enthusiast-passionate-about-exploring-the-depths-834a9d140115" rel="noopener">read on medium →</a>
+        <a class="read" href="https://medium.com/@DhruxMan/hex-encoding-in-xss-a-sneaky-bypass-story-5c413aec49b5" rel="noopener">read on medium →</a>
       </article>
       <article class="article reveal" data-title="blind os command injection time delays poc theory practical vulnerability research">
         <span class="date">jul 2024</span>
         <div>
           <span class="cat">vulnerability research · web security</span>
-          <h3><a href="https://medium.com/@DhruxMan" rel="noopener">Blind OS Command Injection with Time Delays: From Theory to Practical POC</a></h3>
+          <h3><a href="https://medium.com/@DhruxMan/hola-hackers-im-dhruv-singh-a-cybersecurity-enthusiast-passionate-about-exploring-the-depths-834a9d140115" rel="noopener">Blind OS Command Injection with Time Delays: From Theory to Practical POC</a></h3>
           <p>Turning an invisible vulnerability into a measurable signal — building a time-delay-based proof of concept for blind OS command injection, step by step.</p>
         </div>
-        <a class="read" href="https://medium.com/@DhruxMan" rel="noopener">read on medium →</a>
+        <a class="read" href="https://medium.com/@DhruxMan/hola-hackers-im-dhruv-singh-a-cybersecurity-enthusiast-passionate-about-exploring-the-depths-834a9d140115" rel="noopener">read on medium →</a>
       </article>
       <div class="no-results" id="noResults">no articles match your search.</div>
     </div>
@@ -333,10 +350,42 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
   </div>
 </section>
 
+<!-- ============ MEDIUM ENGAGEMENT ============ -->
+<section id="engagement">
+  <div class="wrap">
+    <p class="eyebrow reveal">04 — reader engagement</p>
+    <h2 class="reveal">Read, and responded to.</h2>
+    <p class="sub">Figures and comments captured from my Medium account, December 2026. Totals cover the five articles listed above.</p>
+    <div class="eng-stats">
+      <div class="card"><strong>~3.5K</strong><span>total views</span></div>
+      <div class="card"><strong>~1.8K</strong><span>total reads</span></div>
+      <div class="card"><strong>2.1K</strong><span>views · Hex Encoding in XSS</span></div>
+      <div class="card"><strong>1.2K</strong><span>views · Blind OS Command Injection</span></div>
+    </div>
+    <h3 class="eng-h">Story statistics</h3>
+    <div class="grid g2 shots">
+      <a class="shot" href="assets/img/medium/stats-2024.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/stats-2024.jpg" width="1010" height="292" loading="lazy" alt="Medium statistics: Hex Encoding in XSS, 2.1K views and 1.1K reads; Blind OS Command Injection, 1.2K views and 608 reads"></a>
+      <a class="shot" href="assets/img/medium/stats-2026.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/stats-2026.jpg" width="1010" height="490" loading="lazy" alt="Medium statistics for November 2026: Boundary-Crossing, 7 views and 2 reads; ARTEX, 133 views and 53 reads; PHP2Shell, 60 views and 28 reads"></a>
+    </div>
+    <h3 class="eng-h">On <a href="https://medium.com/@DhruxMan/hex-encoding-in-xss-a-sneaky-bypass-story-5c413aec49b5" target="_blank" rel="noopener">Hex Encoding in XSS</a></h3>
+    <div class="grid g3 shots">
+      <a class="shot" href="assets/img/medium/comment-xss-1.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-xss-1.jpg" width="930" height="355" loading="lazy" alt="Nishant Ojha: great read, these concepts were explained very easily and the hackerone reports helped too!"></a>
+      <a class="shot" href="assets/img/medium/comment-xss-2.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-xss-2.jpg" width="930" height="300" loading="lazy" alt="Aapivasa: This is the best explanation i have ever read"></a>
+      <a class="shot" href="assets/img/medium/comment-xss-3.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-xss-3.jpg" width="930" height="305" loading="lazy" alt="Rajnishad: This really helped me in my exams"></a>
+    </div>
+    <h3 class="eng-h">On <a href="https://medium.com/@DhruxMan/hola-hackers-im-dhruv-singh-a-cybersecurity-enthusiast-passionate-about-exploring-the-depths-834a9d140115" target="_blank" rel="noopener">Blind OS Command Injection</a></h3>
+    <div class="grid g3 shots">
+      <a class="shot" href="assets/img/medium/comment-cmdi-1.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-cmdi-1.jpg" width="760" height="400" loading="lazy" alt="Nishant Ojha: A very thorough and detailed bug report, keep up the good work Dhruv, followed by a question about further commands"></a>
+      <a class="shot" href="assets/img/medium/comment-cmdi-2.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-cmdi-2.jpg" width="760" height="260" loading="lazy" alt="Mansi Singh: Insightful! Keep up the good work Dhruv"></a>
+      <a class="shot" href="assets/img/medium/comment-cmdi-3.jpg" target="_blank" rel="noopener"><img src="assets/img/medium/comment-cmdi-3.jpg" width="760" height="300" loading="lazy" alt="Raj nishad: Thanks Dhruv Singh for sharing such an amazing and detailed information"></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ DETECTION ============ -->
 <section id="detection">
   <div class="wrap">
-    <p class="eyebrow reveal">03 — detection engineering</p>
+    <p class="eyebrow reveal">05 — detection engineering</p>
     <h2 class="reveal">Detection content I maintain.</h2>
     <p class="section-lede reveal">My <a href="https://github.com/idsin02/Queries-and-Detection-rules" rel="noopener">Queries-and-Detection-rules</a> repository is a library of detection &amp; triage packages for actively exploited vulnerabilities. Each package follows the same defensive pipeline and ships content in multiple formats so it works across the tools teams actually run.</p>
 
@@ -419,7 +468,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ INTERACTIVE DETECTION LAB ============ -->
 <section id="playground">
   <div class="wrap">
-    <p class="eyebrow reveal">04 — detection engineering lab</p>
+    <p class="eyebrow reveal">06 — detection engineering lab</p>
     <h2 class="reveal">Run a hunt. Investigate, correlate, tune.</h2>
     <p class="section-lede reveal">Choose a lab, load a KQL, CQL, Sigma, or YARA rule, execute deterministic synthetic telemetry, and move through ATT&amp;CK mapping, process investigation, attack timeline, IOC enrichment, and detection tuning.</p>
     <div class="lab-selector reveal" role="group" aria-label="Select detection lab">
@@ -456,7 +505,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ ATT&CK ============ -->
 <section id="attack">
   <div class="wrap">
-    <p class="eyebrow reveal">05 — att&amp;ck coverage</p>
+    <p class="eyebrow reveal">07 — att&amp;ck coverage</p>
     <h2 class="reveal">Techniques I actively hunt.</h2>
     <p class="section-lede reveal">A focused slice of MITRE ATT&amp;CK across four tactics. Select a technique to see how I hunt it and which forensic artifacts I scrutinize.</p>
     <div class="legend reveal">
@@ -471,7 +520,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ PROJECTS ============ -->
 <section id="projects">
   <div class="wrap">
-    <p class="eyebrow reveal">06 — featured projects</p>
+    <p class="eyebrow reveal">08 — featured projects</p>
     <h2 class="reveal">Built, maintained, and documented.</h2>
     <p class="section-lede reveal">Quality over quantity — these are the projects that best represent how I work.</p>
     <div class="article-list reveal" style="margin-top:36px">
@@ -509,7 +558,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ TEMP.HEX ============ -->
 <section id="temphex">
   <div class="wrap">
-    <p class="eyebrow reveal">07 — temp.hex</p>
+    <p class="eyebrow reveal">09 — temp.hex</p>
     <h2 class="reveal">temp.hex — adversary emulation, end to end.</h2>
     <p class="section-lede reveal"><b>temp.hex</b> is my threat hunting lab: a controlled, staged emulation of the tradecraft associated with TEMP.Hex — a China-nexus espionage actor also tracked as <b>Sogu</b>, known for USB-borne entry into air-gapped and isolated networks. Rather than reading about the actor, I rebuilt its attack chain in a lab, captured the telemetry, and wrote the hunts.</p>
     <div class="tex-flow reveal">
@@ -541,7 +590,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ SKILLS (BENTO) ============ -->
 <section id="skills">
   <div class="wrap">
-    <p class="eyebrow reveal">08 — operational capabilities</p>
+    <p class="eyebrow reveal">10 — operational capabilities</p>
     <h2 class="reveal">Proof of work, not percentages.</h2>
     <p class="section-lede reveal">Capabilities organized into operational pillars — each tied to work you can see on this page. Dashed tags mark tooling I'm actively building depth in.</p>
     <div class="bento reveal">
@@ -600,7 +649,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ LEARNING ============ -->
 <section id="learning">
   <div class="wrap">
-    <p class="eyebrow reveal">09 — learning &amp; development</p>
+    <p class="eyebrow reveal">11 — learning &amp; development</p>
     <h2 class="reveal">Always studying the adversary.</h2>
     <div style="margin-top:32px">
       <div class="learning-item reveal">
@@ -613,8 +662,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
       <div class="learning-item reveal">
         <span class="when">certifications</span>
         <div>
-          <h3>Microsoft SC-200 · ISC2 CC · C3SA · CAP</h3>
-          <p>Microsoft Certified: Security Operations Analyst Associate, ISC2 Certified in Cybersecurity, Certified Cyber Security Analyst, and Certified AppSec Practitioner.</p>
+          <h3>SC-200 · ISC2 CC · C3SA · CAP · CTIGA · CLLMSP · Claude Certified Architect</h3>
+          <p>Microsoft Certified: Security Operations Analyst Associate, ISC2 Certified in Cybersecurity, Certified Cyber Security Analyst, Certified AppSec Practitioner, Certified Threat Intelligence &amp; Governance Analyst, Certified LLM Security Professional, and Claude Certified Architect - Professional. <a href="#certificates">View certificates ↓</a></p>
         </div>
       </div>
       <div class="learning-item reveal" style="border-bottom:none">
@@ -628,10 +677,70 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
   </div>
 </section>
 
+<!-- ============ CERTIFICATES ============ -->
+<section id="certificates">
+  <div class="wrap">
+    <p class="eyebrow reveal">12 — certifications &amp; awards</p>
+    <h2 class="reveal">Credentials.</h2>
+    <p class="sub">Select a certificate to view it full size.</p>
+    <div class="grid g3">
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/sc-200.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/sc-200.jpg" alt="Microsoft Certified: Security Operations Analyst Associate (SC-200)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Microsoft Certified: Security Operations Analyst Associate (SC-200)</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/claude-architect-professional.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/claude-architect-professional.jpg" alt="Claude Certified Architect - Professional" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Claude Certified Architect - Professional</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/cllmsp.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/cllmsp.jpg" alt="Certified LLM Security Professional (CLLMSP)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Certified LLM Security Professional (CLLMSP)</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/ctiga.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/ctiga.jpg" alt="Certified Threat Intelligence &amp; Governance Analyst (CTIGA)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Certified Threat Intelligence &amp; Governance Analyst (CTIGA)</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/c3sa.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/c3sa.jpg" alt="Certified Cyber Security Analyst (C3SA)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Certified Cyber Security Analyst (C3SA)</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/cap.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/cap.jpg" alt="Certified AppSec Practitioner (CAP)" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">certification</span>Certified AppSec Practitioner (CAP)</figcaption>
+      </figure>
+      <figure class="card cert">
+        <a class="cert-frame" href="assets/img/certs/on-the-spot-team-award.jpg" target="_blank" rel="noopener">
+          <span>screenshot coming soon</span>
+          <img src="assets/img/certs/on-the-spot-team-award.jpg" alt="On the Spot (Team) Award" onload="this.parentNode.classList.add('has-img')" onerror="this.parentNode.removeAttribute('href');this.remove()">
+        </a>
+        <figcaption><span class="tag">award</span>On the Spot (Team) Award</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ============ RESUME ============ -->
 <section id="resume">
   <div class="wrap">
-    <p class="eyebrow reveal">10 — resume</p>
+    <p class="eyebrow reveal">13 — resume</p>
     <h2 class="reveal">The formal version.</h2>
     <div class="card resume-box reveal">
       <div>
@@ -658,7 +767,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);f
 <!-- ============ CONTACT ============ -->
 <section id="contact">
   <div class="wrap">
-    <p class="eyebrow reveal">11 — contact</p>
+    <p class="eyebrow reveal">14 — contact</p>
     <h2 class="reveal">Let's talk security.</h2>
     <p class="section-lede reveal">Open to conversations about threat research, detection engineering, hunting, and security tooling.</p>
     <div class="contact-grid reveal">
